@@ -1,0 +1,5 @@
+{
+  "name": "StreamShare",
+  "description": "A high-performance media player and video sharing platform. Upload large files and share them with public links.",
+  "requestFramePermissions": []
+}
